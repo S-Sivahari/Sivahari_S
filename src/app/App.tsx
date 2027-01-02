@@ -24,7 +24,7 @@ export default function App() {
     {
       title: 'Programming Languages',
       icon: Code2,
-      skills: ['C++', 'Java', 'Python', 'JavaScript', 'TypeScript'],
+      skills: ['Java', 'Python', 'JavaScript', 'TypeScript'],
     },
     {
       title: 'Frontend Development & Design',
